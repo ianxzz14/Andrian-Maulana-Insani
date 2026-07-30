@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Custom Style - Portfolio Andrian Maulana Insani
+   File: style.css
+   ========================================================================== */
+
+/* Global Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* General Section Layout */
+section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Navbar Style */
+.navbar {
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+}
+
+/* Hero / Jumbotron Section */
+.hero-section {
+    background: linear-gradient(180deg, #0d1b2a 0%, #1b263b 100%);
+}
+
+/* Profile Image Custom Styling (Kotak Berujung Halus) */
+.profile-img {
+    max-width: 280px;
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.03);
+}
+
+/* About Section Background & Card */
+.section-about {
+    background-color: #0d1b2a;
+}
+
+.about-card {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Projects Section & Card Hover Effect */
+.section-pengalaman{
+    background-color: #1b263b;
+}
+
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Contact Section Background & Card */
+.section-contact {
+    background-color: #0d1b2a;
+}
+
+.contact-card {
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}

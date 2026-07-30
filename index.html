@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>My Portfolio | Andrian Maulana Insani</title>
+    
+</head>
+<body id="home" class="bg-dark text-white">
+
+    <!-- Navbar dengan Gradasi Gelap -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow" style="background: linear-gradient(135deg, #0d1b2a, #1b263b);">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#home">Andrian Maulana  Insani</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+                        <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pengalaman">Pengalaman</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- End Navbar -->
+
+    <!-- Jumbotron Hero Section (Foto di Sebelah Kanan) -->
+    <section class="jumbotron min-vh-100 d-flex align-items-center position-relative pt-5" style="background: linear-gradient(180deg, #0d1b2a 0%, #1b263b 100%);">
+        <div class="container mt-4">
+            <div class="row align-items-center flex-column-reverse flex-lg-row">
+                <!-- Teks Menyapa (Kiri) -->
+                <div class="col-lg-7 text-center text-lg-start mt-4 mt-lg-0">
+                    <span class="badge bg-primary px-3 py-2 fs-6 mb-3">Selamat Datang</span>
+                    <h1 class="display-3 fw-bold mb-2">Andrian Maulana Insani</h1>
+                    <p class="fs-4 text-info fw-semibold mb-3">Mahasiswa Software Enggenering </p>
+                    <p class="lead text-light mb-4" style="max-width: 600px;">
+                        Mengembangkan aplikasi web modern, responsif, dan ramah pengguna dengan fokus pada kode yang bersih dan fungsional.
+                    </p>
+                </div>
+                <!-- Foto Profile Kotak (Kanan) -->
+                <div class="col-lg-5 text-center">
+                    <img src="img/pas photo.jpeg" alt="Andrian Maulana Insani" class="profile-img border border-2 border-secondary">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Jumbotron -->
+
+   <!-- About Section -->
+<section id="about" class="py-5" style="background-color: #0b1329;">
+    <div class="container">
+        <!-- Judul Tentang Saya -->
+        <div class="row text-center mb-4">
+            <div class="col">
+                <h2 class="fw-bold text-light">About Me</h2>
+            </div>
+        </div>
+
+        <!-- Section Pendidikan Saya -->
+        <div class="row text-center mb-4 pt-4">
+            <div class="col">
+                <h2 class="fw-bold text-light">Pendidikan Saya</h2>
+            </div>
+        </div>
+
+        <div class="row justify-content-center text-light g-4">
+            <!-- Pendidikan 1: SD -->
+            <div class="col-md-6">
+                <div class="p-3 rounded-4 h-100 d-flex align-items-center gap-3" style="background: linear-gradient(135deg, #0a2540, #0052a3); border: 1px solid rgba(0, 180, 255, 0.3); box-shadow: 0 8px 20px rgba(0, 80, 180, 0.3);">
+                    <img src="img/sd104202.jpeg" alt="SD " class="rounded-3 style-img" style="width: 140px; height: 110px; object-fit: cover;">
+                    <div>
+                        <h5 class="fw-bold mb-1">SD Negeri 104202</h5>
+                        <p class="mb-0 text-light-50 fs-6">Sekolah Dasar</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pendidikan 2: SMP -->
+            <div class="col-md-6">
+                <div class="p-3 rounded-4 h-100 d-flex align-items-center gap-3" style="background: linear-gradient(135deg, #0a2540, #0052a3); border: 1px solid rgba(0, 180, 255, 0.3); box-shadow: 0 8px 20px rgba(0, 80, 180, 0.3);">
+                    <img src="img/smp27.webp" alt="SMP Negeri 27 Medan" class="rounded-3 style-img" style="width: 140px; height: 110px; object-fit: cover;">
+                    <div>
+                        <h5 class="fw-bold mb-1">SMP Negeri 27 Medan</h5>
+                        <p class="mb-1 text-light-50 fs-6">Sekolah Menegah Pertama</p>
+                        <small class="text-info"></small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pendidikan 3: SMK -->
+            <div class="col-md-6">
+                <div class="p-3 rounded-4 h-100 d-flex align-items-center gap-3" style="background: linear-gradient(135deg, #0a2540, #0052a3); border: 1px solid rgba(0, 180, 255, 0.3); box-shadow: 0 8px 20px rgba(0, 80, 180, 0.3);">
+                    <img src="img/smk1.webp" alt="SMK Negeri 1 Percut Sei Tuan" class="rounded-3 style-img" style="width: 140px; height: 110px; object-fit: cover;">
+                    <div>
+                        <h5 class="fw-bold mb-1">SMK Negeri 1 Percut Sei Tuan</h5>
+                        <p class="card-text flex-grow-1 mt-4 fw-bold" style="font-size: 0.90rem;">Sekolah Menengah Kejuruan</p>
+                        <p class="card-text flex-grow-1 mb-5 fw-bold" style="font-size: 0.90rem;">Rekayasa Perangkat Lunak</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pendidikan 4: Perguruan Tinggi -->
+            <div class="col-md-6">
+                <div class="p-3 rounded-4 h-100 d-flex align-items-center gap-3" style="background: linear-gradient(135deg, #0a2540, #0052a3); border: 1px solid rgba(0, 180, 255, 0.3); box-shadow: 0 8px 20px rgba(0, 80, 180, 0.3);">
+                    <img src="img/wbi.jpg" alt="Politeknik Wilmar Bisnis Indonesia" class="rounded-3 style-img" style="width: 140px; height: 110px; object-fit: cover;">
+                    <div>
+                        <h5 class="fw-bold mb-1">Politeknik Wilmar Bisnis Indonesia</h5>
+                        <p class="mb-0 text-light-50 fs-6">Software Engineering Technology</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!-- Projects / Pengalaman Kerja Section -->
+<section id="pengalaman" class="py-5" style="background-color: #0b1329;">
+    <div class="container">
+       <h1 class="text-center fw-bold mb-5 text-light">Pengalaman Kerja</h1> 
+        <!-- Logo Perusahaan di Tengah  -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-auto text-center">
+                <div class="bg-white rounded-circle p-3 d-inline-flex align-items-center justify-content-center shadow-lg" style="width: 140px; height: 140px;">
+                    <!-- Ganti src dengan logo perusahaan/proyek Anda -->
+                    <img src="img/logo-spx.png" alt="Logo Company" class="img-fluid" style="max-height: 90px; object-fit: contain;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Daftar Kartu Pengalaman (2 Kolom) -->
+        <div class="row justify-content-center text-light g-4">
+            
+            <!-- Kartu 1:Kurir -->
+            <div class="col-md-6">
+                <div class="p-3 rounded-4 h-100 d-flex align-items-start gap-3" 
+                     style="background: linear-gradient(135deg, #0a2540, #0052a3); border: 1px solid rgba(0, 180, 255, 0.4); box-shadow: 0 8px 25px rgba(0, 100, 220, 0.35);">
+                    <img src="img/kurir.webp" alt="" class="rounded-3 flex-shrink-0" style="width: 130px; height: 160px; object-fit: cover;">
+                    <div>
+                        <h5 class="fw-bold mb-2">Kurir Paket Shoppe</h5>
+                        <p class="mb-0 fs-6 text-light-50" style="font-size: 0.88rem; line-height: 1.4;">
+                          Saya berpengalaman di bidang logistik sebagai kurir paket di PT Nusantara Kilat Express atau yang lebih dikenal yaitu shopee.
+                        </p>
+                         <p class="mb-0 fs-6 text-light-50" style="font-size: 0.88rem; line-height: 1.4;">
+                          Saya Memiliki pengalaman selama 4 bulan sebagai kurir paket di PT Nusantara Kilat Express (Shopee).Sebelum akhirnya saya dinaikkan jabatan sebaagai operator gudang di PT Nusantara Kilat Express(shopee)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kartu 2: DW Shoppe -->
+            <div class="col-md-6">
+                <div class="p-3 rounded-4 h-100 d-flex align-items-start gap-3" 
+                     style="background: linear-gradient(135deg, #0a2540, #0052a3); border: 1px solid rgba(0, 180, 255, 0.4); box-shadow: 0 8px 25px rgba(0, 100, 220, 0.35);">
+                    <img src="img/dw shoppe.jpg" alt="" class="rounded-3 flex-shrink-0" style="width: 130px; height: 160px; object-fit: cover;">
+                    <div>
+                        <h5 class="fw-bold mb-2">Daily Worker Shopee</h5>
+                        <p class="mb-0 fs-6 text-light-50" style="font-size: 0.88rem; line-height: 1.4;">
+                         Saya baru 1 bulan pengalaman sebagai daily worker atau operator gudang di PT Nusantara Kilat Express.
+                        </p>
+                         <p class="mb-0 fs-6 text-light-50" style="font-size: 0.88rem; line-height: 1.4;">
+                         Saya bekerja di divisi outbound yang dimana memasukkan barang dari gudang besar(DC) ke  mobil kontainer agar diantar ke gudang kecil(Hub),saya masih status aktif sebagai daily worker  
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End Projects / Pengalaman -->
+
+    <!-- Footer -->
+    <footer class="text-white text-center py-4" style="background-color:#0d1b2a">
+        <div class="container">
+            <p class="mb-0 text-secondary">&copy; 2026 Created with  <span class="text-white fw-semibold">Andrian Maulana Insani</span>.</p>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
